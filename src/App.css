@@ -1,38 +1,117 @@
-.App {
-  text-align: center;
-}
+@import url('https://fonts.googleapis.com/css2?family=Oswald&family=Roboto&display=swap');
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.pageBackground {
+  padding: 40px 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.container {
+  font-family: 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: rgba(251, 239, 217, 0.829);
+  color: #121212;
+  padding: 40px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  line-height: 1.6;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.name {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 0;
+  border-bottom: none;
+  margin-bottom: 6px;
+}
+
+.title {
+  font-size: 1.5rem;
+  color: #555;
+}
+
+.contact {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.link {
+  color: #007acc;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom-color 0.3s ease;
+}
+
+.link:hover, .linkHover {
+  border-bottom-color: #007acc;
+}
+
+.section {
+  margin-bottom: 40px;
+  border: 1px solid #007acc;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: inset 0 0 10px #cce4ff;
+}
+
+.sectionTitle {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  border-bottom: 3px solid #007acc;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #121212;
+}
+
+.list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.listItem {
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.subTitle {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.emphasizedText {
+  font-style: italic;
+  color: #666;
+}
+
+.paragraph {
+  font-size: 1rem;
+  max-width: 800px;
+  color: #333;
+}
+
+.projectDescription {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #555;
 }
